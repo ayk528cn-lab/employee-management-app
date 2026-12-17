@@ -12,7 +12,7 @@
 
 - Figmaリンク：[社員情報管理アプリ デザインファイル（SCR-003を含む）](https://www.figma.com/design/WxBwoFKnmVQ7JLc8Zvd5xW/employee-management?node-id=0-1&t=0tjJTjnF2NItN0PC-1)
 
-## 3. 項目定義
+## 3.項目定義
 
 | 項目ID |  項目名 | 種別 | 必須 | 入力例・制約 | 備考 |
 | :--- | :--- | :--- | :---: | :--- | :--- |
