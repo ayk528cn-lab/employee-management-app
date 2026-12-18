@@ -10,7 +10,7 @@
 
 ## 2.画面イメージ
 
-- Figmaリンク:[社員情報管理アプリ デザインファイル(SCR-002を含む)](https://www.figma.com/design/WxBwoFKnmVQ7JLc8Zvd5xW/employee-management?node-id=0-1&t=0tjJTjnF2NItN0PC-1)
+- Figmaリンク：[社員情報管理アプリ デザインファイル(SCR-002を含む)](https://www.figma.com/design/WxBwoFKnmVQ7JLc8Zvd5xW/employee-management?node-id=0-1&t=0tjJTjnF2NItN0PC-1)
 
 ## 3.項目定義
 
